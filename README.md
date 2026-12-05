@@ -47,7 +47,7 @@ class Student(models.Model):
         return self.Name
 ```
 # OUTPUT
-![alt text](../output.png)
+![alt text](<../Screenshot 2026-12-05 201858.png>)
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
